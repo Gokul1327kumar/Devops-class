@@ -1,0 +1,13 @@
+stages:
+build job
+test
+
+build-job:
+stages:build
+script:
+-echo"Building the Project..."
+
+test-job:
+stages:test
+script:
+-echo"Test Running..."
