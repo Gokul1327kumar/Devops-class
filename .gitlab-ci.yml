@@ -1,13 +1,10 @@
 stages:
-build job
-test
+ -test
 
-build-job:
-stages:build
-script:
--echo"Building the Project...."
-
-test-job:
-stages:test
-script:
--echo"Test Running...."
+test:
+  stage: test
+  script:
+    - echo "installing node.js"
+    - apt-get update && apt-get install -y nodejs npm
+     npm install
+     npm test
